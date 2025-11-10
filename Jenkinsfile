@@ -5,8 +5,6 @@ pipeline {
     IMAGE_NAME = "fraud-detection-repo/fraud-detection-analysis-app"
     CLUSTER_NAME = 'autopilot-cluster-1'
     CLUSTER_ZONE = 'us-central1'
-    GCP_CRED_ID  = 'addalaravirajagcpauthkey'
-    GOOGLE_APPLICATION_CREDENTIALS = 'C:\\iam everything\\Learning\\GCP\\jenkins-gcp-key.json'
 
     // Optional toggle: use local Docker build instead of Cloud Build
     USE_LOCAL_DOCKER = 'false'
