@@ -1,0 +1,24 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: fraud-detection-analysis-app
+  labels:
+    app: fraud-detection-analysis-app
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: fraud-detection-analysis-app
+  template:
+    metadata:
+      labels:
+        app: fraud-detection-analysis-app
+    spec:
+      containers:
+      - name: fraud-detection-analysis-app
+        image: us-central1-docker.pkg.dev/crack-adapter-477717-u2/fraud-detection-repo/fraud-detection-analysis-app:latest
+        ports:
+        - containerPort: 8080
+        env:
+        - name: SPRING_PROFILES_ACTIVE
+          value: "prod"
